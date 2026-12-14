@@ -2,8 +2,9 @@ import streamlit as st
 import pandas as pd
 import pickle
 from preprocess_func import preprocess_data
-
-with open("my_model.pickle", "rb") as file:
+from pathlib import Path
+Base_dir = Path(__file__).resolve().parent
+with open(Base_dir/ "my_model.pickle", "rb") as file:
     loaded_data = pickle.load(file)
     
     
